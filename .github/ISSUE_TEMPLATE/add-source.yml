@@ -1,0 +1,39 @@
+name: Add or update a business license source
+description: Share a city, county, or state business license link (no code needed)
+title: "[SOURCE] "
+body:
+  - type: input
+    id: state
+    attributes:
+      label: State
+      placeholder: UT
+    validations:
+      required: true
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: City, town, or county
+      placeholder: Beaver
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Who issues general business licenses here?
+      options:
+        - Municipal (city/town)
+        - County
+        - State
+        - No general business license
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      placeholder: https://...
+  - type: textarea
+    id: notes
+    attributes:
+      label: What does it show or miss?
+      placeholder: CSV/PDF/directory, home-based flag, dates, closures, or records-request notes
