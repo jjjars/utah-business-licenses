@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+data/
+raw_downloads/
+
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.bak
+*.pre_*
