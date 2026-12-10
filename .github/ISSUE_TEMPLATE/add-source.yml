@@ -1,10 +1,10 @@
 name: Add or update a business license source
 description: Share a city, county, or state business license link (no code needed)
-title: "[SOURCE] UT - Riverton"
+title: "[SOURCE] UT - Salt Lake City"
 body:
   - type: markdown
     attributes:
-      value: "Replace `UT - Riverton` in the title with your state and town."
+      value: "Replace `UT - Salt Lake City` in the title with your state and town."
   - type: input
     id: state
     attributes:
@@ -16,7 +16,7 @@ body:
     id: jurisdiction
     attributes:
       label: City, town, or county
-      placeholder: Riverton
+      placeholder: Salt Lake City
     validations:
       required: true
   - type: dropdown
